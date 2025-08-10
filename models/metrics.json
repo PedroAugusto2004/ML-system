@@ -1,0 +1,14 @@
+{
+  "accuracy": 0.6665,
+  "feature_importance": {
+    "age": 0.11289620795505384,
+    "tenure": 0.18823082366984598,
+    "monthly_charges": 0.20899286407565815,
+    "total_charges": 0.14499337399953915,
+    "contract_type_encoded": 0.21824967286026692,
+    "payment_method_encoded": 0.054967635589674275,
+    "internet_service_encoded": 0.0279727610839767,
+    "tech_support_encoded": 0.027509673148122884,
+    "online_security_encoded": 0.01618698761786196
+  }
+}

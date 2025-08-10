@@ -1,0 +1,17 @@
+{
+  "name": "ml-churn-prediction",
+  "version": "1.0.0",
+  "description": "Serverless ML API for customer churn prediction",
+  "main": "lambda_function.py",
+  "scripts": {
+    "deploy": "serverless deploy",
+    "remove": "serverless remove",
+    "logs": "serverless logs -f predict -t"
+  },
+  "dependencies": {
+    "serverless-python-requirements": "^6.0.0"
+  },
+  "devDependencies": {
+    "serverless": "^3.38.0"
+  }
+}
